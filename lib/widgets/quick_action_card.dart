@@ -32,7 +32,7 @@ class QuickActionCard extends StatelessWidget {
           crossAxisAlignment: CrossAxisAlignment.start,
           children: [
             CircleAvatar(
-              backgroundColor: color.withOpacity(.2),
+              backgroundColor: color.withValues(alpha: .2),
               child: Icon(icon, color: color),
             ),
 

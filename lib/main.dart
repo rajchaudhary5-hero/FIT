@@ -1,5 +1,5 @@
 import 'package:flutter/material.dart';
-import 'screens/home_screen.dart';
+import 'screens/main_shell.dart';
 
 void main() {
   runApp(const FitingApp());
@@ -14,7 +14,7 @@ class FitingApp extends StatelessWidget {
       debugShowCheckedModeBanner: false,
       title: 'Fiting',
       theme: ThemeData.dark(),
-      home: const HomeScreen(),
+      home: const MainShell(),
     );
   }
 }

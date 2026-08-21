@@ -21,7 +21,7 @@ class SummaryItem extends StatelessWidget {
 
         CircleAvatar(
           radius: 20,
-          backgroundColor: color.withOpacity(.15),
+          backgroundColor: color.withValues(alpha: .15),
           child: Icon(
             icon,
             color: color,

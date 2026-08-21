@@ -47,7 +47,7 @@ class _GoalScreenState extends State<GoalScreen> {
             const SizedBox(height: 25),
 
             DropdownButtonFormField<String>(
-              value: goal,
+              initialValue: goal,
               dropdownColor: Colors.black,
               decoration: const InputDecoration(
                 labelText: "Fitness Goal",

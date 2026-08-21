@@ -7,11 +7,11 @@ class RescueWorkoutScreen extends StatefulWidget {
   final String goal;
 
   const RescueWorkoutScreen({
-    Key? key,
+    super.key,
     required this.place,
     required this.time,
     required this.goal,
-  }) : super(key: key);
+  });
 
   @override
   State<RescueWorkoutScreen> createState() =>
@@ -218,7 +218,7 @@ class _RescueWorkoutScreenState
               padding: const EdgeInsets.all(16),
 
               decoration: BoxDecoration(
-                color: Colors.blueGrey.withOpacity(.18),
+                color: Colors.blueGrey.withValues(alpha: .18),
                 borderRadius:
                     BorderRadius.circular(18),
               ),

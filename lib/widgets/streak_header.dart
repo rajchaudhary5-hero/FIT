@@ -57,8 +57,8 @@ class StreakHeader extends StatelessWidget {
             ),
             decoration: BoxDecoration(
               color: uploadedToday
-                  ? Colors.green.withOpacity(0.15)
-                  : Colors.red.withOpacity(0.15),
+                  ? Colors.green.withValues(alpha: 0.15)
+                  : Colors.red.withValues(alpha: 0.15),
               borderRadius: BorderRadius.circular(30),
             ),
             child: Text(

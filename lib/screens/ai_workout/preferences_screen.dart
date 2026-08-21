@@ -48,7 +48,7 @@ class _PreferencesScreenState extends State<PreferencesScreen> {
             const SizedBox(height: 25),
 
             DropdownButtonFormField<String>(
-              value: experience,
+              initialValue: experience,
               dropdownColor: Colors.black,
               decoration: const InputDecoration(
                 labelText: "Experience",
@@ -100,7 +100,7 @@ class _PreferencesScreenState extends State<PreferencesScreen> {
             const SizedBox(height: 20),
 
             DropdownButtonFormField<String>(
-              value: equipment,
+              initialValue: equipment,
               dropdownColor: Colors.black,
               decoration: const InputDecoration(
                 labelText: "Equipment",
@@ -134,7 +134,7 @@ class _PreferencesScreenState extends State<PreferencesScreen> {
             const SizedBox(height: 20),
 
             DropdownButtonFormField<String>(
-              value: medicalCondition,
+              initialValue: medicalCondition,
               dropdownColor: Colors.black,
               decoration: const InputDecoration(
                 labelText: "Medical Condition",

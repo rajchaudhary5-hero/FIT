@@ -274,7 +274,7 @@ class _FitingStreakScreenState extends State<FitingStreakScreen> {
       Container(
         padding: const EdgeInsets.all(18),
         decoration: BoxDecoration(
-          color: Colors.orange.withOpacity(.12),
+          color: Colors.orange.withValues(alpha: .12),
           borderRadius:
               BorderRadius.circular(18),
         ),
@@ -467,10 +467,10 @@ Container(
       Container(
         padding: const EdgeInsets.all(18),
         decoration: BoxDecoration(
-          color: Colors.orange.withOpacity(.12),
+          color: Colors.orange.withValues(alpha: .12),
           borderRadius: BorderRadius.circular(20),
           border: Border.all(
-            color: Colors.orange.withOpacity(.4),
+            color: Colors.orange.withValues(alpha: .4),
           ),
         ),
         child: Column(

@@ -4,7 +4,6 @@ import 'ai_workout/basic_info_screen.dart';
 import 'trainer_screen.dart';
 import 'fiting_streak_screen.dart';
 
-import '../widgets/bottom_nav.dart';
 import '../widgets/today_summary_card.dart';
 import '../widgets/today_plan_card.dart';
 import '../widgets/daily_mission_card.dart';
@@ -136,8 +135,6 @@ class HomeScreen extends StatelessWidget {
           ),
         ),
       ),
-
-      bottomNavigationBar: const BottomNav(),
     );
   }
 }
